@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BicycleCheckList/BicycleCheckList.csproj">
+    <Deploy />
+  </Project>
+</Solution>
